@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# CMake build output
+build/
+
+# Personal notes
+notes.txt
+memory/
+
+# Python virtualenv
+.venv
+
+# Test assets / model files (download on demand, don't commit)
+*.wav
+*.npy
+*.gguf
+*.f32
